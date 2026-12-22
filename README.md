@@ -142,3 +142,7 @@ llama-server \
 - **Base Model**: [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) by Meta Superintelligence Labs, licensed under **Apache-2.0**.
 - **Reference Q8_0 & GGUF Tooling**: `ggml-org/llama.cpp` (`b13559`), `unsloth/Muse-Glimmer-1.5-30B-GGUF`, and `bartowski/Muse-Glimmer-1.5-30B-GGUF` (667-chunk base `imatrix` merged with our 200-chunk Japanese/tool calibration `imatrix`).
 - **SBSB Concept & Prior 8GB Work**: Inspired by [`noMasGPUs/Muse-Glimmer-1.5-30B-CoffeyRoast-Ristretto-8GB-GGUF`](https://huggingface.co/noMasGPUs/Muse-Glimmer-1.5-30B-CoffeyRoast-Ristretto-8GB-GGUF); ported to Linux with 65-bin projected Forward-KL, `Q4_0` support, stratified document-end holdout validation, and 3-stage bake verification.
+
+
+## 量子化レシピ（BF16 からの再構築）
+- [`recipes/reproduce_quantize.md`](recipes/reproduce_quantize.md) および `recipes/*.txt`（416 行テンソル配分）を参照してください。
