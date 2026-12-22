@@ -1,0 +1,8 @@
+Apache License, Version 2.0
+
+This repository's original scripts, benchmarks, and harness code are licensed under the Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0).
+
+Attribution & Derived Model Notice:
+- Base Model: Meta Muse Glimmer 1.5 30B (https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B), Copyright Meta Platforms, Inc., licensed under Apache-2.0.
+- SBSB-v2 Linux implementation in `sbsb_v2/` is adapted and extended from prior open tools published by `noMasGPUs` (`Muse-Glimmer-1.5-30B-CoffeyRoast-Ristretto-8GB-GGUF`).
+- Combined importance matrix (`ja-merged-imatrix.gguf`) merges base calibration statistics from `bartowski/Muse-Glimmer-1.5-30B-GGUF` with original Japanese & tool-call calibration chunks.

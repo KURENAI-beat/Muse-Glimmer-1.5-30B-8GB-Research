@@ -1,0 +1,114 @@
+=== Starting llama-server for C-Q4KJA (off4, c16384, KV q8_0) ===
+
+=== Running Arm: C-Q4KJA_raw (24 tasks) ===
+  [read_01       ] full_success    | tools=0 retries=0 time=28.5s
+  [read_02       ] full_success    | tools=0 retries=0 time=16.5s
+  [read_03       ] full_success    | tools=0 retries=0 time=36.2s
+  [read_04       ] full_success    | tools=0 retries=0 time=20.8s
+  [read_05       ] full_success    | tools=0 retries=0 time=12.1s
+  [read_06       ] full_success    | tools=0 retries=0 time=20.1s
+  [read_07       ] full_success    | tools=0 retries=0 time=35.9s
+  [read_08       ] full_success    | tools=0 retries=0 time=9.0s
+  [fact_01       ] full_success    | tools=4 retries=0 time=48.7s
+  [fact_02       ] full_success    | tools=1 retries=0 time=21.8s
+  [fact_03       ] full_success    | tools=1 retries=0 time=34.8s
+  [fact_04       ] full_success    | tools=1 retries=0 time=23.7s
+  [tool_single_01] full_success    | tools=1 retries=0 time=16.5s
+  [tool_single_02] full_success    | tools=0 retries=0 time=9.3s
+  [tool_single_03] full_success    | tools=2 retries=0 time=24.4s
+  [tool_single_04] full_success    | tools=1 retries=0 time=17.5s
+  [tool_multi_01 ] full_success    | tools=3 retries=0 time=52.9s
+  [tool_multi_02 ] full_success    | tools=4 retries=0 time=48.7s
+  [tool_multi_03 ] full_success    | tools=2 retries=0 time=33.2s
+  [tool_multi_04 ] full_success    | tools=1 retries=0 time=17.6s
+  [tool_multi_05 ] full_success    | tools=2 retries=0 time=26.1s
+  [tool_multi_06 ] partial_success | tools=6 retries=0 time=55.4s
+  [tool_multi_07 ] full_success    | tools=2 retries=0 time=51.0s
+  [tool_multi_08 ] full_success    | tools=4 retries=0 time=52.6s
+[SAVED] /home/user/phase8/results_phase8/arm_C-Q4KJA_raw.json -> full_success=23/24 (95.8%)
+
+=== Running Arm: C-Q4KJA_harness (24 tasks) ===
+  [read_01       ] full_success    | tools=0 retries=0 time=25.6s
+  [read_02       ] full_success    | tools=0 retries=0 time=19.5s
+  [read_03       ] full_success    | tools=0 retries=0 time=36.3s
+  [read_04       ] full_success    | tools=0 retries=0 time=16.1s
+  [read_05       ] full_success    | tools=0 retries=0 time=8.4s
+  [read_06       ] full_success    | tools=0 retries=0 time=12.6s
+  [read_07       ] full_success    | tools=0 retries=0 time=23.4s
+  [read_08       ] full_success    | tools=0 retries=0 time=4.6s
+  [fact_01       ] full_success    | tools=3 retries=0 time=42.8s
+  [fact_02       ] full_success    | tools=1 retries=0 time=21.5s
+  [fact_03       ] full_success    | tools=1 retries=0 time=30.6s
+  [fact_04       ] full_success    | tools=2 retries=0 time=25.2s
+  [tool_single_01] full_success    | tools=1 retries=0 time=19.6s
+  [tool_single_02] full_success    | tools=1 retries=0 time=32.8s
+  [tool_single_03] full_success    | tools=2 retries=0 time=24.0s
+  [tool_single_04] full_success    | tools=1 retries=0 time=21.5s
+  [tool_multi_01 ] full_success    | tools=3 retries=0 time=80.7s
+  [tool_multi_02 ] full_success    | tools=4 retries=0 time=55.6s
+  [tool_multi_03 ] full_success    | tools=2 retries=0 time=43.4s
+  [tool_multi_04 ] full_success    | tools=1 retries=0 time=14.2s
+  [tool_multi_05 ] full_success    | tools=2 retries=0 time=34.7s
+  [tool_multi_06 ] full_success    | tools=5 retries=0 time=67.4s
+  [tool_multi_07 ] full_success    | tools=2 retries=0 time=54.9s
+  [tool_multi_08 ] full_success    | tools=4 retries=0 time=71.5s
+[SAVED] /home/user/phase8/results_phase8/arm_C-Q4KJA_harness.json -> full_success=24/24 (100.0%)
+[MERGED] Wrote /home/user/phase8/results_phase8/phase8_summary_report.md, blind_human_grading_sheet.md, and blind_key_secret.json
+=== Starting llama-server for SBSBv2-both (off4, c16384, KV q8_0) ===
+
+=== Running Arm: SBSBv2-both_raw (24 tasks) ===
+  [read_01       ] full_success    | tools=0 retries=0 time=20.8s
+  [read_02       ] full_success    | tools=0 retries=0 time=18.2s
+  [read_03       ] full_success    | tools=0 retries=0 time=37.7s
+  [read_04       ] full_success    | tools=0 retries=0 time=13.5s
+  [read_05       ] full_success    | tools=0 retries=0 time=16.9s
+  [read_06       ] full_success    | tools=0 retries=0 time=15.8s
+  [read_07       ] full_success    | tools=0 retries=0 time=21.9s
+  [read_08       ] full_success    | tools=0 retries=0 time=4.6s
+  [fact_01       ] full_success    | tools=2 retries=0 time=31.2s
+  [fact_02       ] full_success    | tools=1 retries=0 time=21.0s
+  [fact_03       ] full_success    | tools=1 retries=0 time=30.9s
+  [fact_04       ] full_success    | tools=2 retries=0 time=38.7s
+  [tool_single_01] full_success    | tools=1 retries=0 time=20.6s
+  [tool_single_02] full_success    | tools=0 retries=0 time=13.1s
+  [tool_single_03] full_success    | tools=2 retries=0 time=21.7s
+  [tool_single_04] full_success    | tools=1 retries=0 time=17.3s
+  [tool_multi_01 ] full_success    | tools=3 retries=0 time=54.2s
+  [tool_multi_02 ] full_success    | tools=4 retries=0 time=52.4s
+  [tool_multi_03 ] full_success    | tools=2 retries=0 time=34.9s
+  [tool_multi_04 ] full_success    | tools=1 retries=0 time=18.3s
+  [tool_multi_05 ] failure         | tools=5 retries=0 time=50.5s
+  [tool_multi_06 ] partial_success | tools=6 retries=0 time=54.9s
+  [tool_multi_07 ] full_success    | tools=2 retries=0 time=60.6s
+  [tool_multi_08 ] full_success    | tools=4 retries=0 time=52.1s
+[SAVED] /home/user/phase8/results_phase8/arm_SBSBv2-both_raw.json -> full_success=22/24 (91.7%)
+
+=== Running Arm: SBSBv2-both_harness (24 tasks) ===
+  [read_01       ] full_success    | tools=0 retries=0 time=23.8s
+  [read_02       ] full_success    | tools=0 retries=0 time=18.8s
+  [read_03       ] full_success    | tools=0 retries=0 time=26.5s
+  [read_04       ] full_success    | tools=0 retries=0 time=12.4s
+  [read_05       ] full_success    | tools=0 retries=0 time=9.1s
+  [read_06       ] full_success    | tools=0 retries=0 time=12.3s
+  [read_07       ] full_success    | tools=0 retries=0 time=18.2s
+  [read_08       ] full_success    | tools=0 retries=0 time=4.4s
+  [fact_01       ] full_success    | tools=3 retries=0 time=42.2s
+  [fact_02       ] full_success    | tools=2 retries=0 time=39.3s
+  [fact_03       ] full_success    | tools=1 retries=0 time=37.1s
+  [fact_04       ] full_success    | tools=2 retries=0 time=24.2s
+  [tool_single_01] full_success    | tools=1 retries=0 time=16.2s
+  [tool_single_02] full_success    | tools=0 retries=0 time=10.7s
+  [tool_single_03] full_success    | tools=2 retries=0 time=24.6s
+  [tool_single_04] full_success    | tools=1 retries=0 time=18.3s
+  [tool_multi_01 ] full_success    | tools=3 retries=0 time=77.5s
+  [tool_multi_02 ] full_success    | tools=4 retries=0 time=54.0s
+  [tool_multi_03 ] full_success    | tools=2 retries=0 time=33.5s
+  [tool_multi_04 ] full_success    | tools=1 retries=0 time=15.3s
+  [tool_multi_05 ] full_success    | tools=2 retries=0 time=32.8s
+  [tool_multi_06 ] full_success    | tools=5 retries=0 time=50.8s
+  [tool_multi_07 ] full_success    | tools=2 retries=0 time=55.1s
+  [tool_multi_08 ] full_success    | tools=4 retries=0 time=51.7s
+[SAVED] /home/user/phase8/results_phase8/arm_SBSBv2-both_harness.json -> full_success=24/24 (100.0%)
+[MERGED] Wrote /home/user/phase8/results_phase8/phase8_summary_report.md, blind_human_grading_sheet.md, and blind_key_secret.json
+[MERGED] Wrote /home/user/phase8/results_phase8/phase8_summary_report.md, blind_human_grading_sheet.md, and blind_key_secret.json
+=== Phase 8 Complete! Summary: /home/user/phase8/results_phase8/phase8_summary_report.md ===

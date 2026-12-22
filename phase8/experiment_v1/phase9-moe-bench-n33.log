@@ -1,0 +1,11 @@
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 7848 MiB):
+  Device 0: NVIDIA GeForce RTX 4060 Laptop GPU, compute capability 8.9, VMM: yes, VRAM: 7848 MiB
+load_backend: loaded CUDA backend from /var/home/user/llama.cpp-bin/llama-b13559/libggml-cuda.so
+load_backend: loaded RPC backend from /var/home/user/llama.cpp-bin/llama-b13559/libggml-rpc.so
+load_backend: loaded CPU backend from /var/home/user/llama.cpp-bin/llama-b13559/libggml-cpu-alderlake.so
+| model                          |       size |     params | backend    | ngl |  n_cpu_moe | threads | n_batch | type_k | type_v |  fa |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | ---------: | ------: | ------: | -----: | -----: | --: | --------------: | -------------------: |
+| qwen3moe 30B.A3B Q4_K - Medium |  17.28 GiB |    30.53 B | CUDA       |  99 |         33 |      16 |     512 |   q8_0 |   q8_0 |   1 |           pp512 |      290.35 ± 146.33 |
+| qwen3moe 30B.A3B Q4_K - Medium |  17.28 GiB |    30.53 B | CUDA       |  99 |         33 |      16 |     512 |   q8_0 |   q8_0 |   1 |           tg128 |         12.14 ± 0.25 |
+
+build: 6a72ead81 (13559)

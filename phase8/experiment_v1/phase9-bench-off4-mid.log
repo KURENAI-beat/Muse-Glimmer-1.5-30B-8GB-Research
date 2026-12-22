@@ -1,0 +1,11 @@
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 7848 MiB):
+  Device 0: NVIDIA GeForce RTX 4060 Laptop GPU, compute capability 8.9, VMM: yes, VRAM: 7848 MiB
+load_backend: loaded CUDA backend from /var/home/user/llama.cpp-bin/llama-b13559/libggml-cuda.so
+load_backend: loaded RPC backend from /var/home/user/llama.cpp-bin/llama-b13559/libggml-rpc.so
+load_backend: loaded CPU backend from /var/home/user/llama.cpp-bin/llama-b13559/libggml-cpu-alderlake.so
+| model                          |       size |     params | backend    | ngl | threads | n_batch | n_ubatch | type_k | type_v |  fa | ot                    |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | ------: | ------: | -------: | -----: | -----: | --: | --------------------- | --------------: | -------------------: |
+| muse-glimmer 30B IQ2_XXS - 2.0625 bpw |   8.20 GiB |    27.85 B | CUDA       |  99 |      16 |     256 |      256 |   q8_0 |   q8_0 |   1 | ^token_embd\.weight=CPU;^blk\.24\.ffn_.*\.weight=CPU;^blk\.25\.ffn_.*\.weight=CPU;^blk\.26\.ffn_.*\.weight=CPU;^blk\.28\.ffn_.*\.weight=CPU |           pp512 |        393.35 ± 7.52 |
+| muse-glimmer 30B IQ2_XXS - 2.0625 bpw |   8.20 GiB |    27.85 B | CUDA       |  99 |      16 |     256 |      256 |   q8_0 |   q8_0 |   1 | ^token_embd\.weight=CPU;^blk\.24\.ffn_.*\.weight=CPU;^blk\.25\.ffn_.*\.weight=CPU;^blk\.26\.ffn_.*\.weight=CPU;^blk\.28\.ffn_.*\.weight=CPU |           tg128 |         12.62 ± 0.07 |
+
+build: 6a72ead81 (13559)

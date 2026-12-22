@@ -1,0 +1,53 @@
+{
+  "note": "Partial 3-condition ablation (scales_only not yet run)",
+  "norms_only": {
+    "student_in": "/content/models/candidateC-Q4KJA-Muse-Glimmer-1.5-30B-8GB.gguf",
+    "gguf_out": "/content/models/candidateC-Q4KJA-Muse-Glimmer-1.5-30B-8GB-SBSBv2-norms_only.gguf",
+    "ablation": "norms_only",
+    "sbsb_rank": 2,
+    "log_a_clamp": 0.4,
+    "n_val_seqs": 32,
+    "stage0_baseline": {
+      "tail_kl": 0.5100770760327578,
+      "ppl": 8.703869811470348,
+      "top1_agree": 0.7509765625
+    },
+    "stage1_pytorch_virtual": {
+      "tail_kl": 0.37674653623253107,
+      "ppl": 7.74550175609286,
+      "top1_agree": 0.78680419921875
+    },
+    "stage2_gguf_baked": {
+      "tail_kl": 0.37674653623253107,
+      "ppl": 7.74550175609286,
+      "top1_agree": 0.78680419921875
+    },
+    "stage1_to_2_kl_drift": 0.0,
+    "elapsed_sec": 2753.2534212560004
+  },
+  "both": {
+    "student_in": "/content/models/candidateC-Q4KJA-Muse-Glimmer-1.5-30B-8GB.gguf",
+    "gguf_out": "/content/models/candidateC-Q4KJA-Muse-Glimmer-1.5-30B-8GB-SBSBv2-both.gguf",
+    "ablation": "both",
+    "sbsb_rank": 2,
+    "log_a_clamp": 0.4,
+    "n_val_seqs": 32,
+    "stage0_baseline": {
+      "tail_kl": 0.5100770760327578,
+      "ppl": 8.703869811470348,
+      "top1_agree": 0.7509765625
+    },
+    "stage1_pytorch_virtual": {
+      "tail_kl": 0.3163419384509325,
+      "ppl": 7.3066935926981325,
+      "top1_agree": 0.8067626953125
+    },
+    "stage2_gguf_baked": {
+      "tail_kl": 0.31644980423152447,
+      "ppl": 7.308342684954914,
+      "top1_agree": 0.80694580078125
+    },
+    "stage1_to_2_kl_drift": 0.00010786578059196472,
+    "elapsed_sec": 3144.0741453220003
+  }
+}

@@ -1,0 +1,12 @@
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 7848 MiB):
+  Device 0: NVIDIA GeForce RTX 4060 Laptop GPU, compute capability 8.9, VMM: yes, VRAM: 7848 MiB
+load_backend: loaded CUDA backend from /var/home/user/llama.cpp-bin/llama-b13559/libggml-cuda.so
+load_backend: loaded RPC backend from /var/home/user/llama.cpp-bin/llama-b13559/libggml-rpc.so
+load_backend: loaded CPU backend from /var/home/user/llama.cpp-bin/llama-b13559/libggml-cpu-alderlake.so
+ggml_backend_cuda_buffer_type_alloc_buffer: allocating 203.93 MiB on device 0: cudaMalloc failed: out of memory
+ggml_gallocr_reserve_n_impl: failed to allocate CUDA0 buffer of size 213832704
+graph_reserve: failed to allocate compute buffers
+llama_init_from_model: failed to initialize the context: failed to allocate compute pp buffers
+llama_bench: error: failed to create context with model '/home/user/models/candidateC-Q4KJA-Muse-Glimmer-1.5-30B-8GB.gguf'
+| model                          |       size |     params | backend    | ngl | threads | n_batch | n_ubatch | type_k | type_v |  fa | ot                    |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | ------: | ------: | -------: | -----: | -----: | --: | --------------------- | --------------: | -------------------: |

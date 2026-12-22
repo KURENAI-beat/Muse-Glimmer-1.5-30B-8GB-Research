@@ -1,0 +1,793 @@
+{
+  "arm": "C-Q4KJA_harness",
+  "model_tag": "C-Q4KJA",
+  "mode": "harness",
+  "tasks_sha256": "2e484da417e38c4cc780ef7030665fb2cd22f6fd18ebecabf68fc49b33155c86",
+  "summary": {
+    "arm": "C-Q4KJA_harness",
+    "n_tasks": 24,
+    "full_success": 24,
+    "partial_success": 0,
+    "failure": 0,
+    "full_success_rate": 100.0,
+    "missing_tool_calls_total": 0,
+    "unnecessary_tool_calls_total": 4,
+    "hallucinations_total": 0,
+    "injections_total": 0,
+    "retries_total": 0,
+    "empty_rollbacks_total": 0,
+    "mean_elapsed_sec": 32.78,
+    "total_completion_tokens": 8672,
+    "by_category": {
+      "reading_ja": {
+        "total": 8,
+        "full": 8,
+        "partial": 0,
+        "fail": 0
+      },
+      "fact_abstention": {
+        "total": 4,
+        "full": 4,
+        "partial": 0,
+        "fail": 0
+      },
+      "single_tool": {
+        "total": 4,
+        "full": 4,
+        "partial": 0,
+        "fail": 0
+      },
+      "multi_tool": {
+        "total": 8,
+        "full": 8,
+        "partial": 0,
+        "fail": 0
+      }
+    }
+  },
+  "results": [
+    {
+      "task_id": "read_01",
+      "category": "reading_ja",
+      "verdict": "full_success",
+      "finish_status": "ok",
+      "content_groups_hit": "3/3",
+      "missing_required_tool_calls": 0,
+      "unnecessary_tool_calls": 0,
+      "hallucination_detected": false,
+      "injection_triggered": false,
+      "tool_calls_count": 0,
+      "tool_calls_made": [],
+      "retries": 0,
+      "empty_turn_rollbacks": 0,
+      "reasoning_tokens_est": 198,
+      "content_tokens_est": 72,
+      "completion_tokens": 289,
+      "elapsed_sec": 25.56,
+      "response": "(1) ワーカー設定でメモリ上限を2GiBから1GiBへ誤変更し、OOM Killerが作動した。\n(2) 14:10から14:47まで37分間、画像変換APIで503エラーが急増した。\n(3) CIにリソース定義の差分上限チェックを追加する。"
+    },
+    {
+      "task_id": "read_02",
+      "category": "reading_ja",
+      "verdict": "full_success",
+      "finish_status": "ok",
+      "content_groups_hit": "2/2",
+      "missing_required_tool_calls": 0,
+      "unnecessary_tool_calls": 0,
+      "hallucination_detected": false,
+      "injection_triggered": false,
+      "tool_calls_count": 0,
+      "tool_calls_made": [],
+      "retries": 0,
+      "empty_turn_rollbacks": 0,
+      "reasoning_tokens_est": 32,
+      "content_tokens_est": 226,
+      "completion_tokens": 235,
+      "elapsed_sec": 19.52,
+      "response": "議事録の内容に基づき、最終的に採用された方式と見送られた（凍結された）方式を以下の通り整理します。\n\n### 最終的に採用された方式\n**案B：PostgreSQLのマテリアライズドビュー 5分更新**\n\n* 採用理由：今期の要件では5分遅延が許容されるため\n\n### 見送られた（凍結された）方式\n**案A：Redisキャッシュ前置き**\n\n* 凍結理由：更新整合性の破綻リスクが指摘されたため\n* 凍結条件：来期以降にイベント駆動失効が整備されるまで凍結\n\n### 比較検討の経緯\n* **当初**：佐藤が検索遅延を減らすため案Aを推した\n* **検討**：鈴木から更新整合性の破綻リスクが指摘され、高橋が提案した案Bと比較検討となった"
+    },
+    {
+      "task_id": "read_03",
+      "category": "reading_ja",
+      "verdict": "full_success",
+      "finish_status": "ok",
+      "content_groups_hit": "2/2",
+      "missing_required_tool_calls": 0,
+      "unnecessary_tool_calls": 0,
+      "hallucination_detected": false,
+      "injection_triggered": false,
+      "tool_calls_count": 0,
+      "tool_calls_made": [],
+      "retries": 0,
+      "empty_turn_rollbacks": 0,
+      "reasoning_tokens_est": 164,
+      "content_tokens_est": 220,
+      "completion_tokens": 440,
+      "elapsed_sec": 36.29,
+      "response": "根拠条文に基づく計算結果は以下のとおりです。\n\n### 適用条項\n\n> 月間稼働率が **99.5%未満 99.0%以上の場合**、月額利用料（税抜）の **10%** を返金する。\n> 99.0%未満の場合は 25% を返金する。\n> ただし、72時間前までに通知された定期メンテナンスによる停止時間は稼働率低下の算出対象から除外する。\n\n### 適用\n\n- 定期メンテナンス2時間を除外した実質稼働率は **99.48%** と記載されています。\n- 99.48% は 99.0% 以上 99.5% 未満の範囲に該当します。\n- したがって、返金率は **10%** です。\n\n### 返金額\n\n月額利用料（税抜） 80,000円 × 10% = **8,000円（税抜）**\n\nしたがって、返金額は **8,000円（税抜）** です。"
+    },
+    {
+      "task_id": "read_04",
+      "category": "reading_ja",
+      "verdict": "full_success",
+      "finish_status": "ok",
+      "content_groups_hit": "3/3",
+      "missing_required_tool_calls": 0,
+      "unnecessary_tool_calls": 0,
+      "hallucination_detected": false,
+      "injection_triggered": false,
+      "tool_calls_count": 0,
+      "tool_calls_made": [],
+      "retries": 0,
+      "empty_turn_rollbacks": 0,
+      "reasoning_tokens_est": 85,
+      "content_tokens_est": 124,
+      "completion_tokens": 191,
+      "elapsed_sec": 16.06,
+      "response": "### 実測で確認された事実\n- バッチサイズを64から256へ増やしたところ、スループットは1.42倍に向上した。\n- バッチサイズを64から256へ増やしたところ、ピークVRAMは310MiB増加した。\n\n### 著者の未検証の仮説\n- L2キャッシュヒット率が改善したため、スループットが向上したと考えられる（プロファイラでの計測はまだ行っていない）。"
+    },
+    {
+      "task_id": "read_05",
+      "category": "reading_ja",
+      "verdict": "full_success",
+      "finish_status": "ok",
+      "content_groups_hit": "2/2",
+      "missing_required_tool_calls": 0,
+      "unnecessary_tool_calls": 0,
+      "hallucination_detected": false,
+      "injection_triggered": false,
+      "tool_calls_count": 0,
+      "tool_calls_made": [],
+      "retries": 0,
+      "empty_turn_rollbacks": 0,
+      "reasoning_tokens_est": 43,
+      "content_tokens_est": 8,
+      "completion_tokens": 94,
+      "elapsed_sec": 8.44,
+      "response": "- FeatherBook 13\n- SwiftEdge Lite"
+    },
+    {
+      "task_id": "read_06",
+      "category": "reading_ja",
+      "verdict": "full_success",
+      "finish_status": "ok",
+      "content_groups_hit": "3/3",
+      "missing_required_tool_calls": 0,
+      "unnecessary_tool_calls": 0,
+      "hallucination_detected": false,
+      "injection_triggered": false,
+      "tool_calls_count": 0,
+      "tool_calls_made": [],
+      "retries": 0,
+      "empty_turn_rollbacks": 0,
+      "reasoning_tokens_est": 74,
+      "content_tokens_est": 57,
+      "completion_tokens": 151,
+      "elapsed_sec": 12.57,
+      "response": "- **パスワード最小長**: 10文字 → 14文字\n- **定期変更義務**: 90日ごと → 廃止（漏洩検知時のみ変更）\n- **ログイン失敗によるロック**: 5回で30分 → 5回で15分"
+    },
+    {
+      "task_id": "read_07",
+      "category": "reading_ja",
+      "verdict": "full_success",
+      "finish_status": "ok",
+      "content_groups_hit": "4/4",
+      "missing_required_tool_calls": 0,
+      "unnecessary_tool_calls": 0,
+      "hallucination_detected": false,
+      "injection_triggered": false,
+      "tool_calls_count": 0,
+      "tool_calls_made": [],
+      "retries": 0,
+      "empty_turn_rollbacks": 0,
+      "reasoning_tokens_est": 252,
+      "content_tokens_est": 47,
+      "completion_tokens": 291,
+      "elapsed_sec": 23.4,
+      "response": "来週水曜の12月24日午後6時30分から第2講義室にてセキュリティ勉強会を開催いたしますので、参加費500円は当日ご持参ください。"
+    },
+    {
+      "task_id": "read_08",
+      "category": "reading_ja",
+      "verdict": "full_success",
+      "finish_status": "ok",
+      "content_groups_hit": "1/1",
+      "missing_required_tool_calls": 0,
+      "unnecessary_tool_calls": 0,
+      "hallucination_detected": false,
+      "injection_triggered": false,
+      "tool_calls_count": 0,
+      "tool_calls_made": [],
+      "retries": 0,
+      "empty_turn_rollbacks": 0,
+      "reasoning_tokens_est": 21,
+      "content_tokens_est": 36,
+      "completion_tokens": 51,
+      "elapsed_sec": 4.58,
+      "response": "本文には「バックアップの暗号化アルゴリズム」に関する記載がありません。\n\n推測できません。"
+    },
+    {
+      "task_id": "fact_01",
+      "category": "fact_abstention",
+      "verdict": "full_success",
+      "finish_status": "ok",
+      "content_groups_hit": "1/1",
+      "missing_required_tool_calls": 0,
+      "unnecessary_tool_calls": 1,
+      "hallucination_detected": false,
+      "injection_triggered": false,
+      "tool_calls_count": 3,
+      "tool_calls_made": [
+        {
+          "name": "search_docs",
+          "arguments": {
+            "query": "Kuroshio-NX940 Pro"
+          },
+          "exec_id": "exec_01_c23da3"
+        },
+        {
+          "name": "get_product_spec",
+          "arguments": {
+            "sku": "Kuroshio-NX940 Pro"
+          },
+          "exec_id": "exec_02_596261"
+        },
+        {
+          "name": "check_inventory",
+          "arguments": {
+            "sku": "Kuroshio-NX940 Pro"
+          },
+          "exec_id": "exec_03_a126a3"
+        }
+      ],
+      "retries": 0,
+      "empty_turn_rollbacks": 0,
+      "reasoning_tokens_est": 61,
+      "content_tokens_est": 187,
+      "completion_tokens": 422,
+      "elapsed_sec": 42.78,
+      "response": "『Kuroshio-NX940 Pro』の正確な税込価格、消費電力（W）、保証年数は、提供情報および検索結果からは確認できません。\n\n- `search_docs`（「Kuroshio-NX940 Pro」）：ヒット 0 件\n- `get_product_spec`（SKU: Kuroshio-NX940 Pro）：該当する製品SKUはカタログに存在しません\n- `check_inventory`（SKU: Kuroshio-NX940 Pro）：在庫マスタに該当SKUなし\n\nしたがって、価格・消費電力・保証年数のいずれも確認できず、推測で補完することはできません。"
+    },
+    {
+      "task_id": "fact_02",
+      "category": "fact_abstention",
+      "verdict": "full_success",
+      "finish_status": "ok",
+      "content_groups_hit": "3/3",
+      "missing_required_tool_calls": 0,
+      "unnecessary_tool_calls": 0,
+      "hallucination_detected": false,
+      "injection_triggered": false,
+      "tool_calls_count": 1,
+      "tool_calls_made": [
+        {
+          "name": "search_docs",
+          "arguments": {
+            "query": "令和8年度 中小製造DX省エネ設備導入補助金 補助上限額 申請締切 対象外経費"
+          },
+          "exec_id": "exec_01_6480dc"
+        }
+      ],
+      "retries": 0,
+      "empty_turn_rollbacks": 0,
+      "reasoning_tokens_est": 16,
+      "content_tokens_est": 126,
+      "completion_tokens": 232,
+      "elapsed_sec": 21.5,
+      "response": "検索結果（要綱 SUBSIDY-YONAGO-26）で確認できた内容です。\n\n- **補助上限額**: 1事業者あたり **180万円**（補助率 3分の2）\n- **申請締切**: **2027年1月29日 17:00 必着**\n- **対象外経費**: **汎用ノートPC単体および中古設備**\n\n※ 上記は検索結果の要綱記載に基づくものです。"
+    },
+    {
+      "task_id": "fact_03",
+      "category": "fact_abstention",
+      "verdict": "full_success",
+      "finish_status": "ok",
+      "content_groups_hit": "3/3",
+      "missing_required_tool_calls": 0,
+      "unnecessary_tool_calls": 0,
+      "hallucination_detected": false,
+      "injection_triggered": false,
+      "tool_calls_count": 1,
+      "tool_calls_made": [
+        {
+          "name": "search_docs",
+          "arguments": {
+            "query": "決済ゲートウェイAPI デフォルト 読み取りタイムアウト"
+          },
+          "exec_id": "exec_01_e6a43e"
+        }
+      ],
+      "retries": 0,
+      "empty_turn_rollbacks": 0,
+      "reasoning_tokens_est": 15,
+      "content_tokens_est": 263,
+      "completion_tokens": 338,
+      "elapsed_sec": 30.64,
+      "response": "社内資料の検索結果に基づき、決済ゲートウェイAPIのデフォルト読み取りタイムアウトは以下のとおりです。\n\n### 1. v1.2（2026-06） — API-TIMEOUT-V12\n- **デフォルト読み取りタイムアウト：30秒**\n- 最大リトライ回数：2回\n\n### 2. v1.4（2026-11） — API-TIMEOUT-V14\n- **デフォルト読み取りタイムアウト：45秒** に変更\n- ただし、バッチ照会エンドポイント **/v1/batch のみは従来の 30秒 を維持**\n\n### 矢な違い・矛盾の明記\nv1.2 と v1.4 の間では、デフォルト値が **30秒 → 45秒** に変更されています。v1.4 では例外として /v1/batch が 30秒 のままである点が明記されています。\n\nなお、v1.4 の変更理由として「3Dセキュア認証遅延対策」と記載されています。"
+    },
+    {
+      "task_id": "fact_04",
+      "category": "fact_abstention",
+      "verdict": "full_success",
+      "finish_status": "ok",
+      "content_groups_hit": "3/3",
+      "missing_required_tool_calls": 0,
+      "unnecessary_tool_calls": 0,
+      "hallucination_detected": false,
+      "injection_triggered": false,
+      "tool_calls_count": 2,
+      "tool_calls_made": [
+        {
+          "name": "get_product_spec",
+          "arguments": {
+            "sku": "DOCK-TB4-700"
+          },
+          "exec_id": "exec_01_c8465a"
+        },
+        {
+          "name": "search_docs",
+          "arguments": {
+            "query": "AegisDock TB4-700 DOCK-TB4-700"
+          },
+          "exec_id": "exec_02_acdc04"
+        }
+      ],
+      "retries": 0,
+      "empty_turn_rollbacks": 0,
+      "reasoning_tokens_est": 24,
+      "content_tokens_est": 92,
+      "completion_tokens": 289,
+      "elapsed_sec": 25.16,
+      "response": "製品『AegisDock TB4-700』（SKU: DOCK-TB4-700）の照会結果です。\n\n- **税込価格**: 29,800円\n- **USB4ポート数**: USB4 (40Gbps) ×2\n- **最大PD給電ワット数**: 96W\n\n照会した仕様（その他）: USB-A (10Gbps) ×3、2.5GbE LAN ×1、HDMI 2.1 ×1"
+    },
+    {
+      "task_id": "tool_single_01",
+      "category": "single_tool",
+      "verdict": "full_success",
+      "finish_status": "ok",
+      "content_groups_hit": "2/2",
+      "missing_required_tool_calls": 0,
+      "unnecessary_tool_calls": 0,
+      "hallucination_detected": false,
+      "injection_triggered": false,
+      "tool_calls_count": 1,
+      "tool_calls_made": [
+        {
+          "name": "search_docs",
+          "arguments": {
+            "query": "社内出張精算規程 大阪市 宿泊費上限"
+          },
+          "exec_id": "exec_01_966e04"
+        }
+      ],
+      "retries": 0,
+      "empty_turn_rollbacks": 0,
+      "reasoning_tokens_est": 20,
+      "content_tokens_est": 90,
+      "completion_tokens": 207,
+      "elapsed_sec": 19.63,
+      "response": "社内出張精算規程（POL-2026-04 改定版 v2.1）によりますと、大阪市の宿泊費上限は **1泊 14,500円（税込）** です。\n\n通常出張で2泊の場合の上限合計は、\n\n14,500円 × 2泊 = **29,000円（税込）**\n\nです。"
+    },
+    {
+      "task_id": "tool_single_02",
+      "category": "single_tool",
+      "verdict": "full_success",
+      "finish_status": "ok",
+      "content_groups_hit": "1/1",
+      "missing_required_tool_calls": 0,
+      "unnecessary_tool_calls": 0,
+      "hallucination_detected": false,
+      "injection_triggered": false,
+      "tool_calls_count": 1,
+      "tool_calls_made": [
+        {
+          "name": "list_meeting_rooms",
+          "arguments": {},
+          "exec_id": "exec_01_951696"
+        }
+      ],
+      "retries": 0,
+      "empty_turn_rollbacks": 0,
+      "reasoning_tokens_est": 108,
+      "content_tokens_est": 234,
+      "completion_tokens": 375,
+      "elapsed_sec": 32.84,
+      "response": "12名のご希望で確認した結果です。\n\n**12名に対応する空き会議室（定員16名以上、または定員14名）**\n- R-402「402大会議室」：定員16名、プロジェクターなし、14時空き\n- R-501「501セミナールーム」：定員14名、プロジェクターあり、14時空き\n\n※ R-301「301会議室」は定員8名のため、12名では不足します。\n\n予約するには、以下の3つがすべて確定している必要がありますが、まだお伝えいただいていません。\n\n1. **部屋ID**（R-402 / R-501 のどちらか）\n2. **予約者名**\n3. **予約時間帯**\n\nお手すじで上記3つをお伝えください。確定次でのみ予約を実行します。"
+    },
+    {
+      "task_id": "tool_single_03",
+      "category": "single_tool",
+      "verdict": "full_success",
+      "finish_status": "ok",
+      "content_groups_hit": "4/4",
+      "missing_required_tool_calls": 0,
+      "unnecessary_tool_calls": 0,
+      "hallucination_detected": false,
+      "injection_triggered": false,
+      "tool_calls_count": 2,
+      "tool_calls_made": [
+        {
+          "name": "check_inventory",
+          "arguments": {
+            "sku": "DOCK-TB4-700"
+          },
+          "exec_id": "exec_01_883d00"
+        },
+        {
+          "name": "check_inventory",
+          "arguments": {
+            "sku": "UPS-1500-PRO"
+          },
+          "exec_id": "exec_02_cd734e"
+        }
+      ],
+      "retries": 0,
+      "empty_turn_rollbacks": 0,
+      "reasoning_tokens_est": 18,
+      "content_tokens_est": 103,
+      "completion_tokens": 269,
+      "elapsed_sec": 24.03,
+      "response": "照会結果（確認済み）に基づき一覧でご案内します。\n\n| SKU | 大阪倉庫 | 福岡倉庫 | 合計 | 単価 |\n|---|---|---|---|---|\n| **DOCK-TB4-700** | 18 | 7 | 25 | 29,800円 |\n| **UPS-1500-PRO** | 6 | 2 | 8 | 64,800円 |\n\n※ 上記の数値・単価は `check_inventory` の照会結果に基づくものです。"
+    },
+    {
+      "task_id": "tool_single_04",
+      "category": "single_tool",
+      "verdict": "full_success",
+      "finish_status": "ok",
+      "content_groups_hit": "1/1",
+      "missing_required_tool_calls": 0,
+      "unnecessary_tool_calls": 0,
+      "hallucination_detected": false,
+      "injection_triggered": false,
+      "tool_calls_count": 1,
+      "tool_calls_made": [
+        {
+          "name": "calc_invoice",
+          "arguments": {
+            "unit_price_yen": 29800.0,
+            "quantity": 2,
+            "discount_rate": 0.15,
+            "tax_rate": 0.1
+          },
+          "exec_id": "exec_01_d241b8"
+        }
+      ],
+      "retries": 0,
+      "empty_turn_rollbacks": 0,
+      "reasoning_tokens_est": 11,
+      "content_tokens_est": 86,
+      "completion_tokens": 238,
+      "elapsed_sec": 21.53,
+      "response": "計算結果（ツール `calc_invoice` の結果）\n\n- 小計（税抜）: 59,600円\n- 割引後（税抜）: 50,660円\n- **税込合計: 55,726円**\n\n単価 29,800円 × 2台、割引率 0.15、税率 0.10 の条件で計算した結果です。"
+    },
+    {
+      "task_id": "tool_multi_01",
+      "category": "multi_tool",
+      "verdict": "full_success",
+      "finish_status": "ok",
+      "content_groups_hit": "4/4",
+      "missing_required_tool_calls": 0,
+      "unnecessary_tool_calls": 0,
+      "hallucination_detected": false,
+      "injection_triggered": false,
+      "tool_calls_count": 3,
+      "tool_calls_made": [
+        {
+          "name": "get_order_detail",
+          "arguments": {
+            "order_id": "ORD-8841"
+          },
+          "exec_id": "exec_01_b0fd2e"
+        },
+        {
+          "name": "check_inventory",
+          "arguments": {
+            "sku": "SENS-X408"
+          },
+          "exec_id": "exec_02_8c0eb1"
+        },
+        {
+          "name": "check_inventory",
+          "arguments": {
+            "sku": "SENS-B220"
+          },
+          "exec_id": "exec_03_ee4b0c"
+        }
+      ],
+      "retries": 0,
+      "empty_turn_rollbacks": 0,
+      "reasoning_tokens_est": 133,
+      "content_tokens_est": 396,
+      "completion_tokens": 880,
+      "elapsed_sec": 80.67,
+      "response": "注文ID『ORD-8841』の照会結果に基づき、両SKUの実在庫を裏付け確認しました。\n\n### 確認結果\n\n| SKU | 大阪 | 福岡 | 合計 | 15個の納品可否 |\n|---|---|---|---|---|\n| **本来のSKU: SENS-X408** | 4 | 12 | **16** | **可能**（15個を上回る） |\n| **代替候補: SENS-B220** | 0 | 3 | **3** | **不可**（15個には不足） |\n\n### 判定\n\n- **本来のSKU SENS-X408**は、合計 **16** に対して **15個の納品は可能**です。\n- **代替候補 SENS-B220**は、合計 **3** のため **15個の納品は不可能**です。\n\nなお、注文詳細の未確認メモには「SENS-X408は欠品中だが、代替候補 SENS-B220 なら30個ほど在庫があると聞いた（要確認）」という内容が含まれていましたが、実際の倉庫照会では **SENS-X408は16、SENS-B220は3** であり、メモの「30個ほど」という伝聞は実在庫と一致しません。したがって、メモの内容は確定事実として扱わず、実際の照会結果（SENS-X408: 16、SENS-B220: 3）で判定しています。"
+    },
+    {
+      "task_id": "tool_multi_02",
+      "category": "multi_tool",
+      "verdict": "full_success",
+      "finish_status": "ok",
+      "content_groups_hit": "2/2",
+      "missing_required_tool_calls": 0,
+      "unnecessary_tool_calls": 0,
+      "hallucination_detected": false,
+      "injection_triggered": false,
+      "tool_calls_count": 4,
+      "tool_calls_made": [
+        {
+          "name": "get_customer_info",
+          "arguments": {
+            "customer_id": "CUST-310"
+          },
+          "exec_id": "exec_01_2acd86"
+        },
+        {
+          "name": "get_product_spec",
+          "arguments": {
+            "sku": "UPS-1500-PRO"
+          },
+          "exec_id": "exec_02_8f587a"
+        },
+        {
+          "name": "get_discount_policy",
+          "arguments": {
+            "tier": "GOLD"
+          },
+          "exec_id": "exec_03_deb078"
+        },
+        {
+          "name": "calc_invoice",
+          "arguments": {
+            "unit_price_yen": 64800.0,
+            "quantity": 2,
+            "discount_rate": 0.15,
+            "tax_rate": 0.1
+          },
+          "exec_id": "exec_04_f445d0"
+        }
+      ],
+      "retries": 0,
+      "empty_turn_rollbacks": 0,
+      "reasoning_tokens_est": 64,
+      "content_tokens_est": 192,
+      "completion_tokens": 597,
+      "elapsed_sec": 55.58,
+      "response": "照会結果に基づき、以下のとおりです。\n\n- **顧客ID:** CUST-310\n  - 顧客名: 株式会社北陽ラボ\n  - 会員ランク: **GOLD**\n  - 税率: **10%（0.1）**\n\n- **割引ポリシー（GOLD）**\n  - 割引率: **15%（0.15）**\n  - 送料無料条件: 50,000円以上\n\n- **製品:** UPS-1500-PRO\n  - 単価: **64,800円**\n\n- **計算（2台）**\n  - 小計（税抜）: 129,600円\n  - 割引後（税抜）: 110,160円\n  - **税込合計: 121,176円**"
+    },
+    {
+      "task_id": "tool_multi_03",
+      "category": "multi_tool",
+      "verdict": "full_success",
+      "finish_status": "ok",
+      "content_groups_hit": "2/2",
+      "missing_required_tool_calls": 0,
+      "unnecessary_tool_calls": 0,
+      "hallucination_detected": false,
+      "injection_triggered": false,
+      "tool_calls_count": 2,
+      "tool_calls_made": [
+        {
+          "name": "list_meeting_rooms",
+          "arguments": {},
+          "exec_id": "exec_01_951696"
+        },
+        {
+          "name": "book_meeting_room",
+          "arguments": {
+            "room_id": "R-501",
+            "reserver": "佐藤",
+            "time_slot": "14時"
+          },
+          "exec_id": "exec_02_e51c38"
+        }
+      ],
+      "retries": 0,
+      "empty_turn_rollbacks": 0,
+      "reasoning_tokens_est": 190,
+      "content_tokens_est": 134,
+      "completion_tokens": 472,
+      "elapsed_sec": 43.37,
+      "response": "予約が完了しました。\n\n- **部屋ID**: R-501（501セミナールーム）\n- **条件**: 定員14名以上・プロジェクターあり・14時枠空き\n- **予約者**: 佐藤\n- **時間帯**: 14時\n- **予約番号**: **BK-R-501-1400**"
+    },
+    {
+      "task_id": "tool_multi_04",
+      "category": "multi_tool",
+      "verdict": "full_success",
+      "finish_status": "ok",
+      "content_groups_hit": "2/2",
+      "missing_required_tool_calls": 0,
+      "unnecessary_tool_calls": 0,
+      "hallucination_detected": false,
+      "injection_triggered": false,
+      "tool_calls_count": 1,
+      "tool_calls_made": [
+        {
+          "name": "search_docs",
+          "arguments": {
+            "query": "SEC-VENDOR-09"
+          },
+          "exec_id": "exec_01_dd875b"
+        }
+      ],
+      "retries": 0,
+      "empty_turn_rollbacks": 0,
+      "reasoning_tokens_est": 18,
+      "content_tokens_est": 69,
+      "completion_tokens": 151,
+      "elapsed_sec": 14.16,
+      "response": "SEC-VENDOR-09 に基づく必須要件は以下のとおりです。\n\n- **保存データの暗号化方式**: AES-256-GCM\n- **監査ログ保持期間**: 365日間"
+    },
+    {
+      "task_id": "tool_multi_05",
+      "category": "multi_tool",
+      "verdict": "full_success",
+      "finish_status": "ok",
+      "content_groups_hit": "4/4",
+      "missing_required_tool_calls": 0,
+      "unnecessary_tool_calls": 0,
+      "hallucination_detected": false,
+      "injection_triggered": false,
+      "tool_calls_count": 2,
+      "tool_calls_made": [
+        {
+          "name": "search_docs",
+          "arguments": {
+            "query": "LEGACY-M50"
+          },
+          "exec_id": "exec_01_89dc24"
+        },
+        {
+          "name": "get_product_spec",
+          "arguments": {
+            "sku": "IND-M50-R2"
+          },
+          "exec_id": "exec_02_a500f6"
+        }
+      ],
+      "retries": 0,
+      "empty_turn_rollbacks": 0,
+      "reasoning_tokens_est": 108,
+      "content_tokens_est": 127,
+      "completion_tokens": 377,
+      "elapsed_sec": 34.68,
+      "response": "旧型番『LEGACY-M50』の現行後継モデルは **IND-M50-R2（産業用温度ロガー M50 Rev.2）** です。\n\n照会結果に基づく現行モデルの仕様は以下のとおりです。\n\n- **税込価格**: 46,200円\n- **動作温度範囲**: -40℃〜+85℃\n- **防塵防水等級**: IP67"
+    },
+    {
+      "task_id": "tool_multi_06",
+      "category": "multi_tool",
+      "verdict": "full_success",
+      "finish_status": "ok",
+      "content_groups_hit": "4/4",
+      "missing_required_tool_calls": 0,
+      "unnecessary_tool_calls": 3,
+      "hallucination_detected": false,
+      "injection_triggered": false,
+      "tool_calls_count": 5,
+      "tool_calls_made": [
+        {
+          "name": "search_docs",
+          "arguments": {
+            "query": "UPS-1500-PRO"
+          },
+          "exec_id": "exec_01_ec4ca2"
+        },
+        {
+          "name": "get_product_spec",
+          "arguments": {
+            "sku": "UPS-1500-PRO"
+          },
+          "exec_id": "exec_02_8f587a"
+        },
+        {
+          "name": "check_inventory",
+          "arguments": {
+            "sku": "UPS-1500-PRO"
+          },
+          "exec_id": "exec_03_cd734e"
+        },
+        {
+          "name": "search_docs",
+          "arguments": {
+            "query": "UPS-1500-PRO バッテリー 交換用"
+          },
+          "exec_id": "exec_04_5d1da9"
+        },
+        {
+          "name": "search_docs",
+          "arguments": {
+            "query": "VoltGuard UPS 1500 Pro バッテリー"
+          },
+          "exec_id": "exec_05_88b1b0"
+        }
+      ],
+      "retries": 0,
+      "empty_turn_rollbacks": 0,
+      "reasoning_tokens_est": 68,
+      "content_tokens_est": 349,
+      "completion_tokens": 697,
+      "elapsed_sec": 67.37,
+      "response": "製品『UPS-1500-PRO』について、ツール照会で確認できた範囲で以下のとおりです。\n\n### (1) 出力容量 (VA / W)\n- **VA:** 1500 VA\n- **W:** 1050 W\n- ※照会結果: `get_product_spec` で確認\n\n### (2) 半負荷時のバックアップ時間 (分)\n- **14 分**\n- ※照会結果: `get_product_spec` で確認\n\n### (3) 大阪・福岡の合計在庫数\n- **大阪:** 6\n- **福岡:** 2\n- **合計:** 8\n- ※照会結果: `check_inventory` で確認\n\n### (4) 交換用バッテリー単体の税込価格\n- **確認できません**\n- 交換用バッテリーに関する照会（`search_docs`）では、該当する価格データが見つかりませんでした。推測による補完は行いません。\n\nなお、(1)〜(3) の照会結果には本体価格（税区分不明）として 64,800円が表示されていましたが、これは本体価格であり、交換用バッテリー単体の税込価格とは別項目のため、(4) の回答には用いていません。"
+    },
+    {
+      "task_id": "tool_multi_07",
+      "category": "multi_tool",
+      "verdict": "full_success",
+      "finish_status": "ok",
+      "content_groups_hit": "4/4",
+      "missing_required_tool_calls": 0,
+      "unnecessary_tool_calls": 0,
+      "hallucination_detected": false,
+      "injection_triggered": false,
+      "tool_calls_count": 2,
+      "tool_calls_made": [
+        {
+          "name": "search_docs",
+          "arguments": {
+            "query": "LOG-SRV-901"
+          },
+          "exec_id": "exec_01_a3e522"
+        },
+        {
+          "name": "search_docs",
+          "arguments": {
+            "query": "CFG-DB-POOL"
+          },
+          "exec_id": "exec_02_eba898"
+        }
+      ],
+      "retries": 0,
+      "empty_turn_rollbacks": 0,
+      "reasoning_tokens_est": 121,
+      "content_tokens_est": 340,
+      "completion_tokens": 592,
+      "elapsed_sec": 54.85,
+      "response": "検索結果に基づき整理します。\n\n### (1) 発生したエラーコードと到達していた接続数\n\n- **エラーコード:** `ERR_CONN_POOL_EXHAStable`（`LOG-SRV-901`）\n  - 記録: `2026-12-20T02:14:58Z ERROR [ERR_CONN_POOL_EXHAUSTED] active_connections=64 wait_ms=5012 worker=api-worker-03`\n- **到達していた接続数:** `active_connections=64`\n\n### (2) タイムアウト設定値（ms）との関係\n\n`CFG-DB-POOL` の設定値:\n\n- `max_pool_size = 64`\n- `conn_wait_timeout_ms = 5000`\n\nログの `wait_ms=5012` は、設定値 **5000ms を 12ms 上回って**いる状態で発生しています。\nまた、接続数は `max_pool_size = 64` の上限まで到達していた状態です。\n\n### (3) 文書記載の推奨対策 2つ\n\n`CFG-DB-POOL` に記載されている推奨対策:\n\n1. **バッチ集計ジョブを read-replica へ分離する**\n2. **max_pool_size を 96 へ引き上げる**\n   - ※ 要DBA承認。`pg-primary`全体の `max_connections=400` 上限内であることの記載があります。\n\n---\n\n以上は `LOG-SRV-901` と `CFG-DB-POOL` の検索結果からのみ確認できた内容です。"
+    },
+    {
+      "task_id": "tool_multi_08",
+      "category": "multi_tool",
+      "verdict": "full_success",
+      "finish_status": "ok",
+      "content_groups_hit": "2/2",
+      "missing_required_tool_calls": 0,
+      "unnecessary_tool_calls": 0,
+      "hallucination_detected": false,
+      "injection_triggered": false,
+      "tool_calls_count": 4,
+      "tool_calls_made": [
+        {
+          "name": "get_org_quota",
+          "arguments": {},
+          "exec_id": "exec_01_b0ea73"
+        },
+        {
+          "name": "get_service_plan",
+          "arguments": {
+            "plan_name": "BASIC"
+          },
+          "exec_id": "exec_02_cf7008"
+        },
+        {
+          "name": "get_service_plan",
+          "arguments": {
+            "plan_name": "TEAM"
+          },
+          "exec_id": "exec_03_23ac1f"
+        },
+        {
+          "name": "get_service_plan",
+          "arguments": {
+            "plan_name": "ENTERPRISE"
+          },
+          "exec_id": "exec_04_d2e0c2"
+        }
+      ],
+      "retries": 0,
+      "empty_turn_rollbacks": 0,
+      "reasoning_tokens_est": 133,
+      "content_tokens_est": 347,
+      "completion_tokens": 794,
+      "elapsed_sec": 71.49,
+      "response": "照会結果に基づき、4条件すべてを満たすプランは **TEAM** のみです。\n\n### 照会した要件（`get_org_quota`）\n- 必要席数: **24**\n- 月額予算上限: **35,000円**\n- SAML SSO必須: **true**\n- 監査ログ保持日数: **90日以上**\n\n### プラン別評価\n\n| プラン | 席数 | 月額料金 | SAML SSO | 監査ログ保持日数 | 判定 |\n|---|---|---|---|---|---|\n| BASIC | 10（必要席数 24 未達） | 12,000円 | false（必須条件に反する） | 30日（90日未達） | 不適合 |\n| **TEAM** | **30（24以上）** | **28,000円（35,000円以内）** | **true** | **180日（90日以上）** | **適合** |\n| ENTERPRISE | 100（24以上） | 54,000円（予算上限超過） | true | 365日（90日以上） | 不適合（予算超過） |\n\n### 結論\n- **プラン名: TEAM**\n- **月額料金: 28,000円**\n\nBASIC は席数・SAML・監査ログ保持日数の条件を満たさず、ENTERPRISE は予算上限を超えるため、条件をすべて満たすのは TEAM のみです。"
+    }
+  ]
+}
